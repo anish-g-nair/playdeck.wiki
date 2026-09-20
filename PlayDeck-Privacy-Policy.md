@@ -1,5 +1,3 @@
-# PlayDeck Privacy Policy
-
 *Last updated: September 20, 2026*
 
 PlayDeck does not collect, transmit, or sell any user data. There is no backend server for this extension.
